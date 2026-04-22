@@ -25,4 +25,4 @@
 
 ***
 
-> [Pulsa aquí!](https://youtu.be/OIxwB36BczE?si=2uT_7XK4FGT8Ayr5) - para ver el vídeo de StudyQuest con todo lo que he avanzado!
+**[Pulsa aquí!](https://youtu.be/OIxwB36BczE?si=2uT_7XK4FGT8Ayr5) - para ver el vídeo de StudyQuest con todo lo que he avanzado!**
