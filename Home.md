@@ -1,3 +1,2 @@
 Welcome to the studyquest wiki!
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/wCw9Uv5tJ10?" frameborder="0" allowfullscreen></iframe>
-`
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/OIxwB36BczE?si=993T7EDGCe9AGWWz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
